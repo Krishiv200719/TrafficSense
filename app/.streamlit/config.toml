@@ -1,0 +1,75 @@
+# Script-level config: Streamlit reads this whichever folder the app is started from.
+[server]
+enableStaticServing = true   # serves app/static/ (self-hosted Archivo / Archivo Narrow)
+runOnSave = false
+
+[client]
+toolbarMode = "viewer"   # hides the developer Deploy button
+
+[browser]
+gatherUsageStats = false
+
+# Light "timetable poster" theme, built to read on a projector:
+# warm white paper, near-black ink, timetable yellow only on the navigation rail and selections.
+[theme]
+base = "light"
+backgroundColor = "#FBF9F3"
+secondaryBackgroundColor = "#F1EDE1"
+textColor = "#16150F"
+borderColor = "#D9D3C2"
+primaryColor = "#16150F"
+linkColor = "#16150F"
+linkUnderline = true
+codeTextColor = "#16150F"
+font = "Archivo, sans-serif"
+headingFont = "Archivo Narrow, Archivo, sans-serif"
+headingFontWeights = [700, 700, 700, 600, 600, 600]
+baseFontSize = 17
+baseRadius = "2px"
+showWidgetBorder = true
+redColor = "#D7261E"
+orangeColor = "#B97F00"
+yellowColor = "#FFD400"
+grayColor = "#8C887C"
+# info and warning boxes in paper and ink rather than default blue / pale yellow
+blueColor = "#4A473D"
+blueBackgroundColor = "#F1EDE1"
+blueTextColor = "#16150F"
+yellowBackgroundColor = "#FFF1A8"
+yellowTextColor = "#16150F"
+redBackgroundColor = "#FBE3E1"
+redTextColor = "#9E1610"
+chartCategoricalColors = ["#16150F", "#8C887C", "#B97F00", "#D7261E", "#5C7A99", "#C9C4B5"]
+dataframeHeaderBackgroundColor = "#F1EDE1"
+
+[[theme.fontFaces]]
+family = "Archivo"
+url = "app/static/fonts/archivo-latin.woff2"
+weight = "100 900"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Archivo"
+url = "app/static/fonts/archivo-latin-ext.woff2"
+weight = "100 900"
+unicodeRange = "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+
+[[theme.fontFaces]]
+family = "Archivo Narrow"
+url = "app/static/fonts/archivo-narrow-latin.woff2"
+weight = "400 700"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Archivo Narrow"
+url = "app/static/fonts/archivo-narrow-latin-ext.woff2"
+weight = "400 700"
+unicodeRange = "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+
+# The navigation rail is the poster's yellow band.
+[theme.sidebar]
+backgroundColor = "#FFD400"
+secondaryBackgroundColor = "#F2C800"
+textColor = "#16150F"
+borderColor = "#16150F"
+primaryColor = "#16150F"

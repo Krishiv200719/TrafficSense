@@ -1,0 +1,37 @@
+{
+  "selected_models": {
+    "regression": "Gradient Boosting",
+    "classification": "Random Forest"
+  },
+  "thresholds": {
+    "lower": 2255.0,
+    "upper": 4584.0
+  },
+  "cleaning_log": {
+    "rows_raw": 48204,
+    "exact_duplicates_removed": 17,
+    "duplicate_timestamps_removed": 7612,
+    "holiday_rows_raw": 53,
+    "holiday_rows_after_spreading": 1203,
+    "temp_zero_kelvin": 10,
+    "rain_over_100mm": 1,
+    "rows_clean": 40575
+  },
+  "rows_train": 31842,
+  "rows_test": 8733,
+  "test_metrics": {
+    "regression": {
+      "MAE": 249.2044778169499,
+      "MSE": 163978.73583457142,
+      "RMSE": 404.94287971832694,
+      "R2": 0.9580629968455804
+    },
+    "classification": {
+      "Accuracy": 0.9085079583190198,
+      "Precision": 0.9085884764013789,
+      "Recall": 0.9085566434295727,
+      "F1": 0.9085719087828688,
+      "Recall_High": 0.9096007918178819
+    }
+  }
+}
